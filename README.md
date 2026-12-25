@@ -1,2 +1,4 @@
-# crow-app-869795
-Velora Studio — crafted for آرام أويال
+# Velora Studio
+
+Crafted for آرام أويال.
+Feature: اني قيدتك ترا اني عدلت على الكود لان أنتَ غبي تسوي اكثر من مستودع لنفس التطبيق
